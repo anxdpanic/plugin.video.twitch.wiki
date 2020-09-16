@@ -16,6 +16,6 @@ To avoid having to type everything manually you can also edit the `settings.xml`
 ```
 
 
-Sourced:
-https://github.com/anxdpanic/Twitch-on-Kodi/issues/461#issuecomment-552670340
-https://github.com/anxdpanic/Twitch-on-Kodi/issues/461#issuecomment-555186911
+Sourced:<br />
+https://github.com/anxdpanic/Twitch-on-Kodi/issues/461#issuecomment-552670340<br />
+https://github.com/anxdpanic/Twitch-on-Kodi/issues/461#issuecomment-555186911<br />
