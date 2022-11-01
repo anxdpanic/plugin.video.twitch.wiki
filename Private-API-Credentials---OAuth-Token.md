@@ -41,8 +41,8 @@ To avoid having to type everything manually you can also edit the `settings.xml`
 - The "Subscriber and Turbo benefits"-Token MAY also expire, but intervals are unknown. If the addon stops working correctly and you already replaced the normal OAuth Token, check if the second Token is still the same as in your browser or also needs updating
 - Generally speaking an empty token is better than a wrong/expired one. If you get any error popup loops or tried different things before coming here and may have screwed up your settings, just reset to the baseline and then follow the guide above. The default values for the relevant settings are:
 
-**Settings - Login - Oauth Token** = <EMPTY>
+**Settings - Login - Oauth Token** = \<EMPTY\>
 
 **Settings - Subscriber and Turbo Benefits - OAuth Client ID** = kimne78kx3ncx6brgo4mv6wki5h1ko
 
-**Settings - Subscriber and Turbo Benefits - OAuth Token** = <EMPTY>
+**Settings - Subscriber and Turbo Benefits - OAuth Token** = \<EMPTY\>
