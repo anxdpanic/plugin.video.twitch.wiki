@@ -1,7 +1,7 @@
 # 1. Base setup (required for using the addon)
 
 1. From the Kodi addon, go to : **Settings - Login** and select **Get OAuth Token**
-2. Visit the URL that is shown in the popup (https://twitchaddon.page.link/Z1iP as of writing this guide, may change in the future)
+2. Visit the URL that is shown in the popup (https://twitchaddon.page.link/1Sk5 as of writing this guide, may change in the future)
 3. Log in with your Twitch account *
 4. On the next page click on the **Authorize** button which is located at the bottom of the screen *
 5. The OAuth token will be displayed. Enter this code in **Settings - Login - OAuth Token** of the Twitch Kodi Addon
